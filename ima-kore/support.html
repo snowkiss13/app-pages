@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>サポート・お問い合わせ - いまコレ！</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f9f9f9;
+        }
+        header {
+            background: #4a90e2;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2em;
+        }
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 40px;
+        }
+        h2 {
+            font-size: 1.3em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #4a90e2;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+        h2:first-of-type {
+            margin-top: 0;
+        }
+        h3 {
+            font-size: 1.1em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: #555;
+        }
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .faq-item {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        .faq-q {
+            font-weight: 600;
+            color: #4a90e2;
+            margin-bottom: 8px;
+        }
+        .contact-info {
+            background: #f0f7ff;
+            padding: 20px;
+            border-radius: 4px;
+            margin: 20px 0;
+            border-left: 4px solid #4a90e2;
+        }
+        .back-link {
+            margin-top: 40px;
+            text-align: center;
+        }
+        .back-link a {
+            color: #4a90e2;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .back-link a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9em;
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>サポート・お問い合わせ</h1>
+        <p>いまコレ！</p>
+    </header>
+
+    <main>
+        <h2>よくあるご質問（FAQ）</h2>
+
+        <div class="faq-item">
+            <div class="faq-q">Q. データはどこに保存されますか？</div>
+            <p>
+                A. すべてのタスク情報は、ご使用の端末内に保存されます。
+                クラウドサーバーには送信されません。オフラインでご利用いただけます。
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q. 複数デバイス間での同期は可能ですか？</div>
+            <p>
+                A. 本アプリは端末内保存のみの設計のため、
+                複数デバイス間での自動同期機能はありません。
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q. 広告は表示されますか？</div>
+            <p>
+                A. いいえ、本アプリに広告は表示されません。
+                シンプルで集中できるUIを提供しています。
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q. ユーザー登録やログインは必要ですか？</div>
+            <p>
+                A. いいえ、ユーザー登録やログインは不要です。
+                インストール後、すぐにご利用いただけます。
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q. 削除したデータは復元できますか？</div>
+            <p>
+                A. 端末内に保存されたデータは、削除後は復元できません。
+                重要なタスクはバックアップをお取りください。
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-q">Q. アプリがクラッシュした場合、データは失われますか？</div>
+            <p>
+                A. 通常、端末内のデータは保持されます。
+                ただし、OS のアップデートやアプリの再インストール時には、
+                データが失われる可能性があります。
+            </p>
+        </div>
+
+        <h2>トラブルシューティング</h2>
+
+        <h3>アプリが開かない</h3>
+        <ul>
+            <li>アプリを完全に終了し、再度開いてください</li>
+            <li>デバイスの再起動を試してください</li>
+            <li>アプリの最新バージョンがインストールされているか確認してください</li>
+        </ul>
+
+        <h3>データが表示されない</h3>
+        <ul>
+            <li>アプリを再度開いてください</li>
+            <li>デバイスの容量が確保されているか確認してください</li>
+        </ul>
+
+        <h3>アプリが遅い</h3>
+        <ul>
+            <li>デバイスの他のアプリを閉じてください</li>
+            <li>デバイスの再起動を試してください</li>
+        </ul>
+
+        <h2>お問い合わせ</h2>
+
+        <div class="contact-info">
+            <p>
+                <strong>その他のご質問やお問い合わせについて：</strong><br>
+                お手数ですが、アプリ内の「お問い合わせ」機能をご利用いただくか、
+                App Store のレビュー機能でお知らせください。<br><br>
+                メール: snowkiss13@gmail.com
+            </p>
+        </div>
+
+        <h2>ご意見・ご提案</h2>
+        <p>
+            いまコレ！をより良くするため、ご意見やご提案をお聞きしています。
+            App Store のレビュー欄や上記のお問い合わせ先にてお送りください。
+            貴重なご指摘をいただき、ありがとうございます。
+        </p>
+
+        <div class="back-link">
+            <a href="index.html">← 戻る</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 いまコレ！. All rights reserved.</p>
+    </footer>
+</body>
+</html>
